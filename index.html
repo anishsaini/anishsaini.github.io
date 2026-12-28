@@ -1,1304 +1,196 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>Anish Saini - Video Editor & Animator Portfolio</title>
-    <meta name="description"
-        content="Creative Video Editor, Animator & Colorist specializing in storytelling through dynamic visuals">
-    <link rel="stylesheet" href="css/style.css?v=2">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
-        rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Anish Saini, video editor and motion designer</title>
+<meta name="description" content="Anish Saini edits, grades and animates video. Freelance video editor, colorist and motion designer based in Kurukshetra, India, working remotely.">
+<meta property="og:title" content="Anish Saini, video editor and motion designer">
+<meta property="og:description" content="Video editing, color grading, motion graphics and 3D. Freelance, working remotely from Kurukshetra, India.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://anishsaini.github.io/">
+<meta name="theme-color" content="#ececee">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,700;0,900;1,900&display=swap">
+<link rel="stylesheet" href="css/style.css?v=3">
+<script>document.documentElement.classList.add('js')</script>
 </head>
-
 <body>
-    <!-- Animated Background -->
-    <div class="animated-bg">
-        <div class="gradient-overlay"></div>
-        <div class="circles">
-            <div class="circle circle-1"></div>
-            <div class="circle circle-2"></div>
-            <div class="circle circle-3"></div>
-        </div>
+<a class="skip" href="#work">Skip to the work</a>
+
+<header class="hero" id="top">
+  <nav aria-label="Main">
+    <a class="me" href="#top">Anish Saini</a>
+    <div>
+      <a href="#work">Work</a>
+      <a href="#skills">Skills</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
     </div>
+  </nav>
+  <div class="stage">
+    <h1>Anish <span>Saini</span></h1>
+    <canvas id="name" aria-hidden="true"></canvas>
+  </div>
+  <div class="intro">
+    <p>I edit, grade and animate video. Freelance, based in Kurukshetra and working remotely.</p>
+    <div class="actions">
+      <a class="btn solid" href="#work">See the work</a>
+      <a class="btn" href="#contact">Start a project</a>
+    </div>
+  </div>
+</header>
 
-    <!-- Navigation -->
-    <nav class="navbar" id="navbar">
-        <div class="container">
-            <div class="nav-brand">
-                <span class="brand-name">Anish Saini</span>
-                <span class="brand-title">Editor & Animator</span>
-            </div>
-            <ul class="nav-menu" id="navMenu">
-                <li><a href="#home" class="nav-link">Home</a></li>
-                <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#skills" class="nav-link">Skills</a></li>
-                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
-            </ul>
-            <div class="hamburger" id="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-        </div>
-    </nav>
+<main>
+<section class="work" id="work">
+  <canvas class="edge" data-color="#0f0d0e" aria-hidden="true"></canvas>
+  <h2>Selected work</h2>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-particles"></div>
-        <div class="container">
-            <div class="hero-content">
-                <div class="hero-text">
-                    <span class="hello-text" data-aos="fade-down">Hello, I'm</span>
-                    <h1 class="hero-title" data-aos="fade-up">Anish Saini</h1>
-                    <div class="typing-container">
-                        <h2 class="hero-subtitle">
-                            <span class="typing-text"></span>
-                            <span class="cursor">|</span>
-                        </h2>
-                    </div>
-                    <p class="hero-description" data-aos="fade-up" data-aos-delay="300">
-                        Creative storyteller crafting dynamic visuals and seamless motion.
-                        Bringing ideas to life through cinematic editing and animation.
-                    </p>
-                    <div class="hero-buttons" data-aos="fade-up" data-aos-delay="400">
-                        <a href="#portfolio" class="btn btn-primary">
-                            <span>View My Work</span>
-                            <i class="fas fa-arrow-right"></i>
-                        </a>
-                        <a href="#contact" class="btn btn-outline">
-                            <span>Get In Touch</span>
-                            <i class="fas fa-envelope"></i>
-                        </a>
-                    </div>
-                    <div class="social-links-hero" data-aos="fade-up" data-aos-delay="500">
-                        <a href="https://www.linkedin.com/in/anish-saini-544449275/" target="_blank" class="social-icon">
-                            <i class="fab fa-linkedin-in"></i>
-                        </a>
-                        <a href="mailto:anishoficial@gmail.com" class="social-icon">
-                            <i class="fas fa-envelope"></i>
-                        </a>
-                        <a href="https://medium.com/@ink_pixels" target="_blank" class="social-icon">
-                            <i class="fab fa-medium-m"></i>
-                        </a>
-                        <a href="tel:+917404663279" class="social-icon">
-                            <i class="fas fa-phone"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="scroll-indicator">
-            <div class="mouse">
-                <div class="wheel"></div>
-            </div>
-            <p>Scroll Down</p>
-        </div>
-    </section>
+  <article class="lead">
+    <a class="pic" href="https://www.linkedin.com/posts/anish-saini-544449275_unrealengine5-davinciresolve-videoediting-activity-7374747117350957056-emrg" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+      <img src="images/spaceship.webp" width="1920" height="802" alt="">
+    </a>
+    <div class="text">
+      <h3>Spaceship, a cinematic trailer in Unreal Engine</h3>
+      <div>
+        <p>A spacecraft crosses the scale of a planet. Sequencer drives the camera and flight path, physics gives the ship its weight, and engine glow and atmospheric entry effects carry the speed.</p>
+        <a class="go" href="https://www.linkedin.com/posts/anish-saini-544449275_unrealengine5-davinciresolve-videoediting-activity-7374747117350957056-emrg" target="_blank" rel="noopener">Watch the trailer on LinkedIn</a>
+      </div>
+      <dl>
+        <dt>Role</dt><dd>Modeling, texturing, edit, grade and sound design</dd>
+        <dt>Tools</dt><dd>Unreal Engine 5, Blender</dd>
+      </dl>
+    </div>
+  </article>
 
-    <!-- About Section - Redesigned & Optimized -->
-    <section id="about" class="about">
-        <div class="container">
-            <div class="section-header" data-aos="fade-up">
-                <span class="section-tag">Who I Am</span>
-                <h2 class="section-title">About Me</h2>
-                <div class="title-underline"></div>
-            </div>
-    
-            <!-- Optimized Bento Grid Layout -->
-            <div class="bento-grid">
-                <!-- Main Profile Card - Takes full width on top -->
-                <div class="bento-item bento-profile glass-effect" data-aos="fade-up" data-aos-delay="100">
-                    <div class="profile-card">
-                        <div class="profile-header">
-                            <div class="avatar-wrapper">
-                                <div class="avatar">
-                                    <i class="fas fa-user"></i>
-                                </div>
-                                <div class="status-indicator"></div>
-                            </div>
-                            <div class="profile-info">
-                                <h3>Anish Saini</h3>
-                                <p class="role">Video Editor & Animator</p>
-                                <div class="location">
-                                    <i class="fas fa-map-marker-alt"></i>
-                                    <span>Kurukshetra, Haryana, India</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="profile-description">
-                            <p>
-                                Creative and detail-oriented Video Editor and Animator with a passion for
-                                storytelling through dynamic visuals and seamless motion. Skilled in editing,
-                                animation, and motion graphics using industry-standard tools.
-                            </p>
-                            <p>
-                                Committed to delivering high-quality content that engages audiences and brings
-                                ideas to life through cinematic editing and professional color grading.
-                            </p>
-                        </div>
-                        <div class="profile-stats">
-                            <div class="stat-item">
-                                <div class="stat-value">1+</div>
-                                <div class="stat-label">Years Experience</div>
-                            </div>
-                            <div class="stat-item">
-                                <div class="stat-value">8+</div>
-                                <div class="stat-label">Projects Done</div>
-                            </div>
-                            <div class="stat-item">
-                                <div class="stat-value">100%</div>
-                                <div class="stat-label">Client Satisfaction</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-    
-                <!-- Experience Card - Left Column -->
-                <div class="bento-item bento-left glass-effect" data-aos="fade-up" data-aos-delay="200">
-                    <div class="icon-badge experience">
-                        <i class="fas fa-briefcase"></i>
-                    </div>
-                    <h3>Professional Experience</h3>
-                    <div class="experience-timeline">
-                        <div class="timeline-item">
-                            <div class="timeline-dot"></div>
-                            <div class="timeline-content">
-                                <div class="timeline-header">
-                                    <h4>Freelance Editor & Animator</h4>
-                                    <span class="timeline-badge">Current</span>
-                                </div>
-                                <p class="timeline-company">Self-Employed • Remote</p>
-                                <ul class="timeline-achievements">
-                                    <li>
-                                        <i class="fas fa-check-circle"></i>
-                                        <span>Edited short films, promotional videos, and social media content</span>
-                                    </li>
-                                    <li>
-                                        <i class="fas fa-check-circle"></i>
-                                        <span>Created custom animations and visual effects</span>
-                                    </li>
-                                    <li>
-                                        <i class="fas fa-check-circle"></i>
-                                        <span>Professional color grading for cinematic results</span>
-                                    </li>
-                                    <li>
-                                        <i class="fas fa-check-circle"></i>
-                                        <span>Delivered high-quality results within deadlines</span>
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-    
-                <!-- Right Column Container -->
-                <div class="bento-right-column">
-                    <!-- Education Card -->
-                    <div class="bento-item bento-small glass-effect" data-aos="fade-up" data-aos-delay="300">
-                        <div class="icon-badge education">
-                            <i class="fas fa-graduation-cap"></i>
-                        </div>
-                        <h3>Education</h3>
-                        <div class="education-content">
-                            <h4>Bachelor's in Computer Applications</h4>
-                            <p class="institution">Kurukshetra University</p>
-                            <div class="timeline">
-                                <i class="fas fa-calendar-alt"></i>
-                                <span>Oct 2022 - Jun 2025</span>
-                            </div>
-                            <div class="progress-wrapper">
-                                <div class="progress-bar">
-                                    <div class="progress-fill" style="width: 100%"></div>
-                                </div>
-                                <span class="progress-label">Completed</span>
-                            </div>
-                        </div>
-                    </div>
-    
-                   
-                </div>
-            </div>
-        </div>
-    </section>
-    
-    <!-- Skills Section - Redesigned -->
-    <section id="skills" class="skills">
-        <div class="container">
-            <div class="section-header" data-aos="fade-up">
-                <span class="section-tag">What I Do</span>
-                <h2 class="section-title">Skills & Expertise</h2>
-                <div class="title-underline"></div>
-            </div>
-    
-            <!-- Skills Cards -->
-            <div class="skills-showcase">
-                <div class="skill-card-modern glass-effect" data-aos="fade-up" data-aos-delay="100">
-                    <div class="skill-card-header">
-                        <div class="skill-icon-modern video">
-                            <i class="fas fa-film"></i>
-                        </div>
-                        <div class="skill-level">Expert</div>
-                    </div>
-                    <h3>Video Editing</h3>
-                    <p>Professional cutting, trimming, and enhancing video content with seamless transitions and
-                        storytelling flow.</p>
-                    <div class="skill-tags">
-                        <span class="tag">Capcut</span>
-                        <span class="tag">DaVinci Resolve</span>
-                    </div>
-                </div>
-    
-                <div class="skill-card-modern glass-effect" data-aos="fade-up" data-aos-delay="200">
-                    <div class="skill-card-header">
-                        <div class="skill-icon-modern color">
-                            <i class="fas fa-palette"></i>
-                        </div>
-                        <div class="skill-level">Expert</div>
-                    </div>
-                    <h3>Color Grading</h3>
-                    <p>Cinematic color correction and grading to achieve the perfect mood and emotional depth in every
-                        frame.</p>
-                    <div class="skill-tags">
-                        <span class="tag">DaVinci Resolve</span>
-                       
-                    </div>
-                </div>
-    
-                <div class="skill-card-modern glass-effect" data-aos="fade-up" data-aos-delay="300">
-                    <div class="skill-card-header">
-                        <div class="skill-icon-modern animation">
-                            <i class="fas fa-cube"></i>
-                        </div>
-                        <div class="skill-level">Intermediate</div>
-                    </div>
-                    <h3>3D Animation</h3>
-                    <p>Creating realistic and engaging 3D animations with attention to detail and smooth motion dynamics.
-                    </p>
-                    <div class="skill-tags">
-                        <span class="tag">Blender</span>
-                        <span class="tag">Unreal Engine</span>
-                    </div>
-                </div>
-    
-                <div class="skill-card-modern glass-effect" data-aos="fade-up" data-aos-delay="400">
-                    <div class="skill-card-header">
-                        <div class="skill-icon-modern motion">
-                            <i class="fas fa-magic"></i>
-                        </div>
-                        <div class="skill-level">Expert</div>
-                    </div>
-                    <h3>Motion Graphics</h3>
-                    <p>Dynamic visual experiences combining animation, typography, and rhythmic design for brand
-                        storytelling.</p>
-                    <div class="skill-tags">
-                        <span class="tag">After Effects</span>
-                        
-                    </div>
-                </div>
-    
-                <div class="skill-card-modern glass-effect" data-aos="fade-up" data-aos-delay="500">
-                    <div class="skill-card-header">
-                        <div class="skill-icon-modern unreal">
-                            <i class="fas fa-gamepad"></i>
-                        </div>
-                        <div class="skill-level">Advanced</div>
-                    </div>
-                    <h3>Unreal Engine</h3>
-                    <p>Real-time 3D rendering, environment creation, and photorealistic visualization for immersive
-                        experiences.</p>
-                    <div class="skill-tags">
-                        <span class="tag">Real-time Rendering</span>
-                        <span class="tag">Visualization</span>
-                    </div>
-                </div>
-    
-                <div class="skill-card-modern glass-effect" data-aos="fade-up" data-aos-delay="600">
-                    <div class="skill-card-header">
-                        <div class="skill-icon-modern design">
-                            <i class="fas fa-photo-video"></i>
-                        </div>
-                        <div class="skill-level">Expert</div>
-                    </div>
-                    <h3>Visual Design</h3>
-                    <p>Strong eye for composition, typography, and brand-centric visual storytelling across all mediums.</p>
-                    <div class="skill-tags">
-                        <span class="tag">Photoshop</span>
-                    </div>
-                </div>
-            </div>
-    
-            <!-- Professional Tools Section - Fixed Icons -->
-            <div class="tools-showcase" data-aos="fade-up" data-aos-delay="700">
-                <div class="tools-header">
-                    <h3>Professional Toolkit</h3>
-                    <p>Industry-standard software I use daily to bring creative visions to life</p>
-                </div>
-            
-                <div class="tools-grid">
-                    <!-- DaVinci Resolve -->
-                    <div class="tool-card glass-effect">
-                        <div class="tool-icon davinci">
-                            <i class="fas fa-video"></i>
-                        </div>
-                        <div class="tool-info">
-                            <h4>DaVinci Resolve</h4>
-                            <p>Color Grading & Editing</p>
-                        </div>
-                        <div class="tool-proficiency">
-                            <div class="proficiency-bar">
-                                <div class="proficiency-fill" style="width: 95%"></div>
-                            </div>
-                            <span class="proficiency-text">95%</span>
-                        </div>
-                    </div>
-            
-                    <!-- After Effects -->
-                    <div class="tool-card glass-effect">
-                        <div class="tool-icon after-effects">
-                            <i class="fas fa-wand-magic-sparkles"></i>
-                        </div>
-                        <div class="tool-info">
-                            <h4>After Effects</h4>
-                            <p>Motion Graphics</p>
-                        </div>
-                        <div class="tool-proficiency">
-                            <div class="proficiency-bar">
-                                <div class="proficiency-fill" style="width: 79%"></div>
-                            </div>
-                            <span class="proficiency-text">79%</span>
-                        </div>
-                    </div>
-            
-                    <!-- Photoshop -->
-                    <div class="tool-card glass-effect">
-                        <div class="tool-icon photoshop">
-                            <i class="fas fa-image"></i>
-                        </div>
-                        <div class="tool-info">
-                            <h4>Photoshop</h4>
-                            <p>Photo Editing</p>
-                        </div>
-                        <div class="tool-proficiency">
-                            <div class="proficiency-bar">
-                                <div class="proficiency-fill" style="width: 75%"></div>
-                            </div>
-                            <span class="proficiency-text">75%</span>
-                        </div>
-                    </div>
-            
-            
-                    <!-- Blender -->
-                    <div class="tool-card glass-effect">
-                        <div class="tool-icon blender">
-                            <i class="fas fa-cube"></i>
-                        </div>
-                        <div class="tool-info">
-                            <h4>Blender</h4>
-                            <p>3D Modeling & Animation</p>
-                        </div>
-                        <div class="tool-proficiency">
-                            <div class="proficiency-bar">
-                                <div class="proficiency-fill" style="width: 82%"></div>
-                            </div>
-                            <span class="proficiency-text">82%</span>
-                        </div>
-                    </div>
-            
-                    <!-- Unreal Engine -->
-                    <div class="tool-card glass-effect">
-                        <div class="tool-icon unreal">
-                            <i class="fas fa-gamepad"></i>
-                        </div>
-                        <div class="tool-info">
-                            <h4>Unreal Engine</h4>
-                            <p>Real-time 3D</p>
-                        </div>
-                        <div class="tool-proficiency">
-                            <div class="proficiency-bar">
-                                <div class="proficiency-fill" style="width: 78%"></div>
-                            </div>
-                            <span class="proficiency-text">78%</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+  <div class="pair images">
+    <article>
+      <a class="pic" href="https://www.linkedin.com/feed/update/urn:li:activity:7384834982466232320/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+        <img src="images/nike.webp" width="1918" height="1012" loading="lazy" alt="">
+      </a>
+      <h3>Nike-inspired animation</h3>
+      <p>A five-second product spot built on motion, typography and rhythm.</p>
+      <dl>
+        <dt>Role</dt><dd>Motion designer</dd>
+        <dt>Tools</dt><dd>After Effects</dd>
+      </dl>
+      <a class="go" href="https://www.linkedin.com/feed/update/urn:li:activity:7384834982466232320/" target="_blank" rel="noopener">Watch the animation on LinkedIn</a>
+    </article>
+    <article>
+      <a class="pic" href="https://www.patreon.com/posts/realistic-slim-141899961" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+        <img src="images/keyboard.webp" width="1219" height="748" loading="lazy" alt="">
+      </a>
+      <h3>Slim keyboard, a game-ready 3D model</h3>
+      <p>A detailed asset for games, cinematics and product renders. Works in Unreal Engine 5, Blender and Maya.</p>
+      <dl>
+        <dt>Role</dt><dd>Modeling and texturing</dd>
+        <dt>Tools</dt><dd>Blender</dd>
+      </dl>
+      <a class="go" href="https://www.patreon.com/posts/realistic-slim-141899961" target="_blank" rel="noopener">Get the model on Patreon</a>
+    </article>
+  </div>
 
-    <!-- Portfolio Section - Redesigned -->
-    <section id="portfolio" class="portfolio">
-        <div class="container">
-            <div class="section-header" data-aos="fade-up">
-                <span class="section-tag">My Work</span>
-                <h2 class="section-title">Featured Projects</h2>
-                <div class="title-underline"></div>
-                <p class="section-description">
-                    A showcase of my best work in video editing, color grading, and motion graphics.
-                    Each project tells a unique story through visual excellence.
-                </p>
-            </div>
-    
-            <!-- Filter & View Controls -->
-            <div class="portfolio-controls" data-aos="fade-up" data-aos-delay="100">
-                <div class="filter-tabs">
-                    <button class="filter-tab active" data-filter="all">
-                        <i class="fas fa-th"></i>
-                        <span>All Projects</span>
-                    </button>
-                    <button class="filter-tab" data-filter="video">
-                        <i class="fas fa-film"></i>
-                        <span>Video Editing</span>
-                    </button>
-                    <button class="filter-tab" data-filter="color">
-                        <i class="fas fa-palette"></i>
-                        <span>Color Grading</span>
-                    </button>
-                    <button class="filter-tab" data-filter="motion">
-                        <i class="fas fa-magic"></i>
-                        <span>Motion Graphics</span>
-                    </button>
-                </div>
-    
-                <div class="view-toggle">
-                    <button class="view-btn active" data-view="grid">
-                        <i class="fas fa-th-large"></i>
-                    </button>
-                    <button class="view-btn" data-view="list">
-                        <i class="fas fa-list"></i>
-                    </button>
-                </div>
-            </div>
-    
-            <!-- Portfolio Grid -->
-            <div class="portfolio-grid grid-view" id="portfolioGrid">
-    
-                <!-- Project 1: Kashmir -->
-                <article class="project-card glass-effect" data-category="video color" data-aos="fade-up"
-                    data-aos-delay="200">
-                    <div class="project-media">
-                        <div class="project-thumbnail">
-                            <img src="images/kashmir-thumb.jpg" alt="Kashmir - A Frame of Pure Calmness"
-                                onerror="this.src='https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&h=600&fit=crop'">
-                            <div class="media-overlay">
-                                <button class="play-btn"
-                                    data-video="https://www.linkedin.com/feed/update/urn:li:activity:7382419469068861440/">
-                                    <i class="fas fa-play"></i>
-                                </button>
-                            </div>
-                        </div>
-                        <div class="project-badges">
-                            <span class="badge featured">
-                                <i class="fas fa-star"></i> Featured
-                            </span>
-                            <span class="badge category">Cinematic</span>
-                        </div>
-                    </div>
-    
-                    <div class="project-content">
-                        <div class="project-header">
-                            <div class="project-meta">
-                                <span class="project-type">
-                                    <i class="fas fa-film"></i> Video Project
-                                </span>
-                                <span class="project-date">
-                                    <i class="fas fa-calendar"></i> 2025
-                                </span>
-                            </div>
-                            <h3 class="project-title">Kashmir — A Frame of Pure Calmness</h3>
-                            <p class="project-excerpt">
-                                A cinematic journey capturing the serene essence of Kashmir — from snow-draped
-                                mountains to crystal-clear lakes. This edit focused on evoking calmness and emotional
-                                depth through precise color grading and rhythmic pacing.
-                            </p>
-                        </div>
-    
-                        <div class="project-details">
-                            <div class="detail-group">
-                                <span class="detail-label">
-                                    <i class="fas fa-user-tie"></i> Role
-                                </span>
-                                <span class="detail-value">Video Editor & Colorist</span>
-                            </div>
-                            <div class="detail-group">
-                                <span class="detail-label">
-                                    <i class="fas fa-clock"></i> Duration
-                                </span>
-                                <span class="detail-value">30 Sec</span>
-                            </div>
-                        </div>
-    
-                        <div class="tech-stack">
-                            <span class="tech-item">
-                                <i class="fas fa-circle"></i> DaVinci Resolve
-                            </span>
-                            <span class="tech-item">
-                                <i class="fas fa-circle"></i> Color Grading
-                            </span>
-                        </div>
-    
-                        <div class="project-stats">
-                            <div class="stat">
-                                <div class="stat-icon">
-                                    <i class="fas fa-eye"></i>
-                                </div>
-                                <div class="stat-info">
-                                    <span class="stat-value">400+</span>
-                                    <span class="stat-label">Views</span>
-                                </div>
-                            </div>
-                            <div class="stat">
-                                <div class="stat-icon">
-                                    <i class="fas fa-heart"></i>
-                                </div>
-                                <div class="stat-info">
-                                    <span class="stat-value">10+</span>
-                                    <span class="stat-label">Likes</span>
-                                </div>
-                            </div>
-                            <div class="stat">
-                                <div class="stat-icon">
-                                    <i class="fas fa-share"></i>
-                                </div>
-                                <div class="stat-info">
-                                    <span class="stat-value">18+</span>
-                                    <span class="stat-label">Shares</span>
-                                </div>
-                            </div>
-                        </div>
-    
-                        <div class="project-actions">
-                            <a href="https://www.linkedin.com/feed/update/urn:li:activity:7382419469068861440/"
-                                target="_blank" class="btn-project primary">
-                                <i class="fas fa-play-circle"></i>
-                                <span>Watch Project</span>
-                            </a>
-                            <button class="btn-project secondary" onclick="shareProject('Kashmir Project')">
-                                <i class="fas fa-share-alt"></i>
-                                <span>Share</span>
-                            </button>
-                        </div>
-                    </div>
-                </article>
+  <div class="pair color">
+    <article>
+      <!-- To use a real frame from the film, replace images/kashmir-scene.svg in both places below, then update the caption. -->
+      <div class="wipe" id="wipe">
+        <img src="images/kashmir-scene.svg" width="1200" height="675" loading="lazy" alt="Illustration of a covered boat on a mountain lake at sunset">
+        <img class="flat" src="images/kashmir-scene.svg" width="1200" height="675" loading="lazy" alt="">
+        <i aria-hidden="true"></i>
+        <input id="grade" type="range" min="0" max="100" value="42" aria-label="Compare flat and graded color">
+      </div>
+      <p class="note">Drag to grade. An illustration made for this page, not a frame from the film.</p>
+      <h3>Kashmir, a frame of pure calmness</h3>
+      <p>Snow-draped mountains and clear lakes in 30 seconds, paced and graded for calm.</p>
+      <dl>
+        <dt>Role</dt><dd>Video editor and colorist</dd>
+        <dt>Tools</dt><dd>DaVinci Resolve</dd>
+      </dl>
+      <a class="go" href="https://www.linkedin.com/feed/update/urn:li:activity:7382419469068861440/" target="_blank" rel="noopener">Watch the film on LinkedIn</a>
+    </article>
+    <article class="panel">
+      <canvas id="chips" aria-hidden="true"></canvas>
+      <h3>Cinematic color transformation</h3>
+      <p>A 3:15 showcase of what correction and custom LUTs can do to ordinary footage.</p>
+      <dl>
+        <dt>Role</dt><dd>Colorist</dd>
+        <dt>Tools</dt><dd>DaVinci Resolve, custom LUTs, HDR grading</dd>
+      </dl>
+      <a class="go" href="https://www.instagram.com/ink.an.pixels/" target="_blank" rel="noopener">See it on Instagram</a>
+    </article>
+  </div>
+</section>
 
-                
-    
-                <!-- Project 2: Nike Animation -->
-                <article class="project-card glass-effect" data-category="motion" data-aos="fade-up" data-aos-delay="300">
-                    <div class="project-media">
-                        <div class="project-thumbnail">
-                            <img src="images/nike-thumb.png" alt="Nike-Inspired Motion Graphics"
-                                onerror="this.src='https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&h=600&fit=crop'">
-                            <div class="media-overlay">
-                                <button class="play-btn"
-                                    data-video="https://www.linkedin.com/feed/update/urn:li:activity:7384834982466232320/">
-                                    <i class="fas fa-play"></i>
-                                </button>
-                            </div>
-                        </div>
-                        <div class="project-badges">
-                            <span class="badge trending">
-                                <i class="fas fa-fire"></i> Trending
-                            </span>
-                            <span class="badge category">Motion Design</span>
-                        </div>
-                    </div>
-    
-                    <div class="project-content">
-                        <div class="project-header">
-                            <div class="project-meta">
-                                <span class="project-type">
-                                    <i class="fas fa-magic"></i> Motion Graphics
-                                </span>
-                                <span class="project-date">
-                                    <i class="fas fa-calendar"></i> 2025
-                                </span>
-                            </div>
-                            <h3 class="project-title">Nike-Inspired Animation</h3>
-                            <p class="project-excerpt">
-                                A highly creative motion graphics project combining animation and visual design.
-                                This brand-centric content showcases dynamic visual experiences through motion,
-                                typography, and rhythm.
-                            </p>
-                        </div>
-    
-                        <div class="project-details">
-                            <div class="detail-group">
-                                <span class="detail-label">
-                                    <i class="fas fa-user-tie"></i> Role
-                                </span>
-                                <span class="detail-value">Motion Designer</span>
-                            </div>
-                            <div class="detail-group">
-                                <span class="detail-label">
-                                    <i class="fas fa-clock"></i> Duration
-                                </span>
-                                <span class="detail-value">0:5 sec</span>
-                            </div>
-                        </div>
-    
-                        <div class="tech-stack">
-                            <span class="tech-item">
-                                <i class="fas fa-circle"></i> After Effects
-                            </span>
-                        </div>
-    
-                        <div class="project-stats">
-                            <div class="stat">
-                                <div class="stat-icon">
-                                    <i class="fas fa-eye"></i>
-                                </div>
-                                <div class="stat-info">
-                                    <span class="stat-value">40+</span>
-                                    <span class="stat-label">Views</span>
-                                </div>
-                            </div>
-                            <div class="stat">
-                                <div class="stat-icon">
-                                    <i class="fas fa-heart"></i>
-                                </div>
-                                <div class="stat-info">
-                                    <span class="stat-value">4+</span>
-                                    <span class="stat-label">Likes</span>
-                                </div>
-                            </div>
-                            <div class="stat">
-                                <div class="stat-icon">
-                                    <i class="fas fa-comment"></i>
-                                </div>
-                                <div class="stat-info">
-                                </div>
-                            </div>
-                        </div>
-    
-                        <div class="project-actions">
-                            <a href="https://www.linkedin.com/feed/update/urn:li:activity:7384834982466232320/"
-                                target="_blank" class="btn-project primary">
-                                <i class="fas fa-play-circle"></i>
-                                <span>Watch Project</span>
-                            </a>
-                            <button class="btn-project secondary" onclick="shareProject('Nike Animation')">
-                                <i class="fas fa-share-alt"></i>
-                                <span>Share</span>
-                            </button>
-                        </div>
-                    </div>
-                </article>
-    
-                <!-- Project 3: Example Color Grading Project -->
-                <article class="project-card glass-effect" data-category="color" data-aos="fade-up" data-aos-delay="400">
-                    <div class="project-media">
-                        <div class="project-thumbnail">
-                            <img src="images/color-grading-thumb.jpg" alt="Professional Color Grading Showcase"
-                                onerror="this.src='https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?w=800&h=600&fit=crop'">
-                            <div class="media-overlay">
-                                <button class="play-btn"
-                                    data-video="https://www.instagram.com/ink.an.pixels/">
-                                    <i class="fas fa-play"></i>
-                                </button>
-                            </div>
-                        </div>
-                        <div class="project-badges">
-                            <span class="badge category">Color Grading</span>
-                        </div>
-                    </div>
-    
-                    <div class="project-content">
-                        <div class="project-header">
-                            <div class="project-meta">
-                                <span class="project-type">
-                                    <i class="fas fa-palette"></i> Color Grading
-                                </span>
-                                <span class="project-date">
-                                    <i class="fas fa-calendar"></i> 2025
-                                </span>
-                            </div>
-                            <h3 class="project-title">Cinematic Color Transformation</h3>
-                            <p class="project-excerpt">
-                                Professional color grading showcase demonstrating the power of color correction
-                                and creative LUTs to transform footage into cinematic masterpieces with emotional depth.
-                            </p>
-                        </div>
-    
-                        <div class="project-details">
-                            <div class="detail-group">
-                                <span class="detail-label">
-                                    <i class="fas fa-user-tie"></i> Role
-                                </span>
-                                <span class="detail-value">Professional Colorist</span>
-                            </div>
-                            <div class="detail-group">
-                                <span class="detail-label">
-                                    <i class="fas fa-clock"></i> Duration
-                                </span>
-                                <span class="detail-value">3:15 min</span>
-                            </div>
-                        </div>
-    
-                        <div class="tech-stack">
-                            <span class="tech-item">
-                                <i class="fas fa-circle"></i> DaVinci Resolve
-                            </span>
-                            <span class="tech-item">
-                                <i class="fas fa-circle"></i> Custom LUTs
-                            </span>
-                            <span class="tech-item">
-                                <i class="fas fa-circle"></i> HDR Grading
-                            </span>
-                        </div>
-    
-                        <div class="project-stats">
-                            <div class="stat">
-                                <div class="stat-icon">
-                                    <i class="fas fa-eye"></i>
-                                </div>
-                                <div class="stat-info">
-                                    <span class="stat-value">3.5K+</span>
-                                    <span class="stat-label">Views</span>
-                                </div>
-                            </div>
-                            <div class="stat">
-                                <div class="stat-icon">
-                                    <i class="fas fa-heart"></i>
-                                </div>
-                                <div class="stat-info">
-                                    <span class="stat-value">100+</span>
-                                    <span class="stat-label">Likes</span>
-                                </div>
-                            </div>
-                            <div class="stat">
-                                <div class="stat-icon">
-                                    <i class="fas fa-bookmark"></i>
-                                </div>
-                                <div class="stat-info">
-                                    <span class="stat-value">30+</span>
-                                    <span class="stat-label">Saved</span>
-                                </div>
-                            </div>
-                        </div>
-    
-                        <div class="project-actions">
-                            <a href="#" class="btn-project primary">
-                                <i class="fas fa-play-circle"></i>
-                                <span>Watch Project</span>
-                            </a>
-                            <button class="btn-project secondary" onclick="shareProject('Color Grading')">
-                                <i class="fas fa-share-alt"></i>
-                                <span>Share</span>
-                            </button>
-                        </div>
-                    </div>
-                </article>
+<section class="skills" id="skills">
+  <h2>What I can take on</h2>
+  <ul>
+    <li><h3>Video editing</h3><p>Cutting, trimming and pacing footage so the story holds from first frame to last.</p><span>DaVinci Resolve, CapCut</span></li>
+    <li><h3>Color grading</h3><p>Correction and grading that set the mood of every shot.</p><span>DaVinci Resolve</span></li>
+    <li><h3>Motion graphics</h3><p>Animation, typography and rhythm for brands and social video.</p><span>After Effects</span></li>
+    <li><h3>3D animation</h3><p>Models and movement, from a single product to a full shot.</p><span>Blender, Unreal Engine</span></li>
+    <li><h3>Real-time environments</h3><p>Worlds built, lit and rendered in engine.</p><span>Unreal Engine</span></li>
+    <li><h3>Visual design</h3><p>Composition, type and stills that match the film.</p><span>Photoshop</span></li>
+  </ul>
+</section>
 
+<section class="about" id="about">
+  <h2>About</h2>
+  <p class="big">I’m a video editor and animator who cares about the details: where a cut lands, how a color feels, when a title moves.</p>
+  <div class="facts">
+    <div>
+      <h3>Freelance editor and animator</h3>
+      <p>Self-employed, remote. Current.</p>
+      <p>Short films, promotional videos and social content, with custom animation, visual effects and color grading.</p>
+    </div>
+    <div>
+      <h3>Bachelor’s in Computer Applications</h3>
+      <p>Kurukshetra University, October 2022 to June 2025.</p>
+    </div>
+  </div>
+</section>
+</main>
 
-                <!-- Project 4: KEyboard -->
-                <article class="project-card glass-effect" data-category="video color" data-aos="fade-up"
-                    data-aos-delay="200">
-                    <div class="project-media">
-                        <div class="project-thumbnail">
-                            <img src="images/3dkeyboard.png" alt="Kashmir - A Frame of Pure Calmness"
-                                onerror="this.src='https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&h=600&fit=crop'">
-                            <div class="media-overlay">
-                                <button class="play-btn"
-                                    data-video="https://www.patreon.com/posts/realistic-slim-141899961?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link">
-                                    <i class="fas fa-play"></i>
-                                </button>
-                            </div>
-                        </div>
-                        <div class="project-badges">
-                            <span class="badge featured">
-                                <i class="fas fa-star"></i> 3D
-                            </span>
-                            <span class="badge category">Cinematic</span>
-                        </div>
-                    </div>
-    
-                    <div class="project-content">
-                        <div class="project-header">
-                            <div class="project-meta">
-                                <span class="project-type">
-                                    <i class="fas fa-film"></i> 3D Project
-                                </span>
-                                <span class="project-date">
-                                    <i class="fas fa-calendar"></i> 2025
-                                </span>
-                            </div>
-                            <h3 class="project-title">Realistic Slim Keyboard 3D Model Game Ready | UE5, Blender, Maya Compatible</h3>
-                            <p class="project-excerpt">
-                                Bring realism and detail to your 3D scenes with this high-quality Slim 
-                                Keyboard 3D Asset — perfect for games, cinematics, product renders, 
-                                or virtual environments.
-                            </p>
-                        </div>
-    
-                        <div class="project-details">
-                            <div class="detail-group">
-                                <span class="detail-label">
-                                    <i class="fas fa-user-tie"></i> Role
-                                </span>
-                                <span class="detail-value">Modling + Texturing</span>
-                            </div>
-                            
-                        </div>
-    
-                        <div class="tech-stack">
-                            <span class="tech-item">
-                                <i class="fas fa-circle"></i> Blender
-                            </span>
-                            <span class="tech-item">
-                                <i class="fas fa-circle"></i> Texturing
-                            </span>
-                        </div>
-    
-                        <div class="project-stats">
-                            <div class="stat">
-                                <div class="stat-icon">
-                                    <i class="fas fa-eye"></i>
-                                </div>
-                                <div class="stat-info">
-                                    <span class="stat-value">400+</span>
-                                    <span class="stat-label">Views</span>
-                                </div>
-                            </div>
-                            <div class="stat">
-                                <div class="stat-icon">
-                                    <i class="fas fa-heart"></i>
-                                </div>
-                                <div class="stat-info">
-                                    <span class="stat-value">6</span>
-                                    <span class="stat-label">Likes</span>
-                                </div>
-                            </div>
-                            <div class="stat">
-                                <div class="stat-icon">
-                                    <i class="fas fa-share"></i>
-                                </div>
-                                <div class="stat-info">
-                                    <span class="stat-value">10+</span>
-                                    <span class="stat-label">Shares</span>
-                                </div>
-                            </div>
-                        </div>
-    
-                        <div class="project-actions">
-                            <a href="https://www.patreon.com/posts/realistic-slim-141899961?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link"
-                                target="_blank" class="btn-project primary">
-                                <i class="fas fa-play-circle"></i>
-                                <span>Watch Project</span>
-                            </a>
-                            <button class="btn-project secondary" onclick="shareProject('Keyboard 3D Model')">
-                                <i class="fas fa-share-alt"></i>
-                                <span>Share</span>
-                            </button>
-                        </div>
-                    </div>
-                </article>
-
-
-                 <!-- Project 5: Spaceship-->
-                <article class="project-card glass-effect" data-category="video color" data-aos="fade-up"
-                    data-aos-delay="200">
-                    <div class="project-media">
-                        <div class="project-thumbnail">
-                            <img src="images/3D-Spaceship.png" alt=3D Spaceship Model- A Cinematic Trailer in Unreal Engine"
-                                onerror="this.src='https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&h=600&fit=crop'">
-                            <div class="media-overlay">
-                                <button class="play-btn"
-                                    data-video="https://www.linkedin.com/posts/anish-saini-544449275_unrealengine5-davinciresolve-videoediting-activity-7374747117350957056-emrg">
-                                    <i class="fas fa-play"></i>
-                                </button>
-                            </div>
-                        </div>
-                        <div class="project-badges">
-                            <span class="badge featured">
-                                <i class="fas fa-star"></i> 3D
-                            </span>
-                            <span class="badge category">Cinematic</span>
-                        </div>
-                    </div>
-    
-                    <div class="project-content">
-                        <div class="project-header">
-                            <div class="project-meta">
-                                <span class="project-type">
-                                    <i class="fas fa-film"></i> 3D Project
-                                </span>
-                                <span class="project-date">
-                                    <i class="fas fa-calendar"></i> 2025
-                                </span>
-                            </div>
-                            <h3 class="project-title">3D Spaceship Model- A Cinematic Trailer in Unreal Engine</h3>
-                            <p class="project-excerpt">
-                                Crafting this cinematic moment involved:
-                                ✨ Matinee & Sequencer Mastery: Orchestrating the complex movement and camera work within UE5's powerful Sequencer tool.
-                                ✨ Physics-Based Animation: Blending keyframed animation with physics simulations to create a believable and weighty flight path.
-                                ✨ Environmental Integration: Ensuring the spacecraft's movement felt authentic against the epic scale of the planet and space environment.
-                                ✨ Lighting & FX Pass: Adding preliminary engine glow and atmospheric entry effects to sell the sense of speed and energy.
-                            </p>
-                        </div>
-    
-                        <div class="project-details">
-                            <div class="detail-group">
-                                <span class="detail-label">
-                                    <i class="fas fa-user-tie"></i> Role
-                                </span>
-                                <span class="detail-value">Modling + Texturing + Editing + Colorgrade + Sound + Design</span>
-                            </div>
-                            
-                        </div>
-    
-                        <div class="tech-stack">
-                            <span class="tech-item">
-                                <i class="fas fa-circle"></i> Unreal Engine 5
-                            </span>
-                            <span class="tech-item">
-                                <i class="fas fa-circle"></i> Blender
-                            </span>
-                        </div>
-    
-                        <div class="project-stats">
-                            <div class="stat">
-                                <div class="stat-icon">
-                                    <i class="fas fa-eye"></i>
-                                </div>
-                                <div class="stat-info">
-                                    <span class="stat-value">400+</span>
-                                    <span class="stat-label">Views</span>
-                                </div>
-                            </div>
-                            <div class="stat">
-                                <div class="stat-icon">
-                                    <i class="fas fa-heart"></i>
-                                </div>
-                                <div class="stat-info">
-                                    <span class="stat-value">6</span>
-                                    <span class="stat-label">Likes</span>
-                                </div>
-                            </div>
-                            <div class="stat">
-                                <div class="stat-icon">
-                                    <i class="fas fa-share"></i>
-                                </div>
-                                <div class="stat-info">
-                                    <span class="stat-value">10+</span>
-                                    <span class="stat-label">Shares</span>
-                                </div>
-                            </div>
-                        </div>
-    
-                        <div class="project-actions">
-                            <a href="https://www.linkedin.com/posts/anish-saini-544449275_unrealengine5-davinciresolve-videoediting-activity-7374747117350957056-emrg"
-                                target="_blank" class="btn-project primary">
-                                <i class="fas fa-play-circle"></i>
-                                <span>Watch Project</span>
-                            </a>
-                            <button class="btn-project secondary" onclick="shareProject('Keyboard 3D Model')">
-                                <i class="fas fa-share-alt"></i>
-                                <span>Share</span>
-                            </button>
-                        </div>
-                    </div>
-                </article>
-    
-    
-            </div>
-    
-            <!-- Load More Button -->
-            <div class="load-more-section" data-aos="fade-up" data-aos-delay="500">
-                <button class="btn-load-more glass-effect">
-                    <span>Load More Projects</span>
-                    <i class="fas fa-arrow-down"></i>
-                </button>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section - Redesigned -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <div class="section-header" data-aos="fade-up">
-                <span class="section-tag">Get In Touch</span>
-                <h2 class="section-title">Let's Create Together</h2>
-                <div class="title-underline"></div>
-            </div>
-    
-            <div class="contact-wrapper">
-                <!-- Left Side - Contact Info -->
-                <div class="contact-info-section" data-aos="fade-right">
-                    <div class="contact-intro glass-effect">
-                        <div class="availability-badge">
-                            <div class="status-dot"></div>
-                            <span>Available for freelance work</span>
-                        </div>
-                        <h3>Ready to bring your vision to life?</h3>
-                        <p>
-                            I'm always excited to collaborate on creative projects. Whether you need
-                            cinematic video editing, stunning color grading, or dynamic motion graphics,
-                            let's discuss how we can create something extraordinary together.
-                        </p>
-    
-                        <div class="quick-stats">
-                            <div class="quick-stat">
-                                <i class="fas fa-clock"></i>
-                                <div class="stat-content">
-                                    <span class="stat-number">24h</span>
-                                    <span class="stat-text">Response Time</span>
-                                </div>
-                            </div>
-                            <div class="quick-stat">
-                                <i class="fas fa-calendar-check"></i>
-                                <div class="stat-content">
-                                    <span class="stat-number">100%</span>
-                                    <span class="stat-text">On-Time Delivery</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-    
-                    <!-- Contact Methods -->
-                    <div class="contact-methods">
-                        <a href="mailto:anishoficial@gmail.com" class="contact-method-card glass-effect" data-aos="fade-up"
-                            data-aos-delay="100">
-                            <div class="method-icon email">
-                                <i class="fas fa-envelope"></i>
-                            </div>
-                            <div class="method-info">
-                                <h4>Email</h4>
-                                <p>anishoficial@gmail.com</p>
-                            </div>
-                            <div class="method-arrow">
-                                <i class="fas fa-arrow-right"></i>
-                            </div>
-                        </a>
-    
-                        <a href="tel:+917404663279" class="contact-method-card glass-effect" data-aos="fade-up"
-                            data-aos-delay="200">
-                            <div class="method-icon phone">
-                                <i class="fas fa-phone"></i>
-                            </div>
-                            <div class="method-info">
-                                <h4>Phone</h4>
-                                <p>+91 7404663279</p>
-                            </div>
-                            <div class="method-arrow">
-                                <i class="fas fa-arrow-right"></i>
-                            </div>
-                        </a>
-    
-                        <a href="https://www.linkedin.com/in/anish-saini-544449275/" target="_blank"
-                            class="contact-method-card glass-effect" data-aos="fade-up" data-aos-delay="300">
-                            <div class="method-icon linkedin">
-                                <i class="fab fa-linkedin-in"></i>
-                            </div>
-                            <div class="method-info">
-                                <h4>LinkedIn</h4>
-                                <p>Connect with me</p>
-                            </div>
-                            <div class="method-arrow">
-                                <i class="fas fa-arrow-right"></i>
-                            </div>
-                        </a>
-    
-                        <div class="contact-method-card glass-effect" data-aos="fade-up" data-aos-delay="400">
-                            <div class="method-icon location">
-                                <i class="fas fa-map-marker-alt"></i>
-                            </div>
-                            <div class="method-info">
-                                <h4>Location</h4>
-                                <p>Kurukshetra, Haryana, India</p>
-                            </div>
-                            <div class="method-badge">
-                                <i class="fas fa-globe"></i>
-                                <span>Remote</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-    
-                <!-- Right Side - Contact Form -->
-                <div class="contact-form-section" data-aos="fade-left">
-                    <div class="contact-form-container glass-effect">
-                        <div class="form-header">
-                            <h3>Send me a message</h3>
-                            <p>Fill out the form below and I'll get back to you as soon as possible</p>
-                        </div>
-    
-                        <form class="contact-form" id="contactForm">
-                            <div class="form-group">
-                                <label for="name">
-                                    <i class="fas fa-user"></i>
-                                    Your Name
-                                </label>
-                                <input type="text" id="name" name="name" placeholder="John Doe" required>
-                            </div>
-    
-                            <div class="form-group">
-                                <label for="email">
-                                    <i class="fas fa-envelope"></i>
-                                    Email Address
-                                </label>
-                                <input type="email" id="email" name="email" placeholder="john@example.com" required>
-                            </div>
-    
-                            <div class="form-group">
-                                <label for="subject">
-                                    <i class="fas fa-bookmark"></i>
-                                    Subject
-                                </label>
-                                <input type="text" id="subject" name="subject" placeholder="Project Inquiry" required>
-                            </div>
-    
-                            <div class="form-group">
-                                <label for="service">
-                                    <i class="fas fa-briefcase"></i>
-                                    Service Needed
-                                </label>
-                                <select id="service" name="service" required>
-                                    <option value="">Select a service</option>
-                                    <option value="video-editing">Video Editing</option>
-                                    <option value="color-grading">Color Grading</option>
-                                    <option value="motion-graphics">Motion Graphics</option>
-                                    <option value="3d-animation">3D Animation</option>
-                                    <option value="full-production">Full Production</option>
-                                    <option value="other">Other</option>
-                                </select>
-                            </div>
-    
-                            <div class="form-group">
-                                <label for="budget">
-                                    <i class="fas fa-dollar-sign"></i>
-                                    Budget Range
-                                </label>
-                                <select id="budget" name="budget">
-                                    <option value="">Select budget range</option>
-                                    <option value="small">₹500 - ₹1,000</option>
-                                    <option value="medium">₹1,000 - ₹5,000</option>
-                                    <option value="large">₹5,000 - ₹10,000</option>
-                                    <option value="enterprise">₹10,000+</option>
-                                </select>
-                            </div>
-    
-                            <div class="form-group full-width">
-                                <label for="message">
-                                    <i class="fas fa-comment-dots"></i>
-                                    Your Message
-                                </label>
-                                <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..."
-                                    required></textarea>
-                            </div>
-    
-                            <button type="submit" class="submit-btn">
-                                <span>Send Message</span>
-                                <i class="fas fa-paper-plane"></i>
-                            </button>
-                        </form>
-    
-                        <div class="form-success" id="formSuccess">
-                            <div class="success-icon">
-                                <i class="fas fa-check-circle"></i>
-                            </div>
-                            <h4>Message Sent Successfully!</h4>
-                            <p>Thank you for reaching out. I'll get back to you within 24 hours.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-    
-            <!-- Social Links Section -->
-            <div class="social-section" data-aos="fade-up" data-aos-delay="500">
-                <div class="social-header">
-                    <h3>Follow My Creative Journey</h3>
-                    <p>Stay updated with my latest projects and behind-the-scenes content</p>
-                </div>
-    
-                <div class="social-grid">
-                    <a href="https://www.linkedin.com/in/anish-saini-544449275/" target="_blank" class="social-card glass-effect">
-                        <div class="social-icon linkedin">
-                            <i class="fab fa-linkedin-in"></i>
-                        </div>
-                        <div class="social-info">
-                            <h4>LinkedIn</h4>
-                            <p>Professional Network</p>
-                        </div>
-                
-                    </a>
-    
-                    <a href="https://medium.com/@ink_pixels" target="_blank" class="social-card glass-effect">
-                        <div class="social-icon medium">
-                            <i class="fab fa-medium-m"></i>
-                        </div>
-                        <div class="social-info">
-                            <h4>Medium</h4>
-                            <p>Blog & Articles</p>
-                        </div>
-                        
-                    </a>
-    
-                    <a href="https://github.com/anishsaini" target="_blank" class="social-card glass-effect">
-                        <div class="social-icon github">
-                            <i class="fab fa-github"></i>
-                        </div>
-                        <div class="social-info">
-                            <h4>GitHub</h4>
-                            <p>Code & Projects</p>
-                        </div>
-                        
-                    </a>
-    
-                    <a href="https://www.instagram.com/ink.an.pixels/" target="_blank" class="social-card glass-effect">
-                        <div class="social-icon instagram">
-                            <i class="fab fa-instagram"></i>
-                        </div>
-                        <div class="social-info">
-                            <h4>Instagram</h4>
-                            <p>Visual Stories</p>
-                        </div>
-                    
-                    </a>
-                </div>
-            </div>
-    
-            <!-- CTA Section -->
-            <div class="cta-section glass-effect" data-aos="fade-up" data-aos-delay="600">
-                <div class="cta-content">
-                    <div class="cta-icon">
-                        <i class="fas fa-rocket"></i>
-                    </div>
-                    <div class="cta-text">
-                        <h3>Have a project in mind?</h3>
-                        <p>Let's turn your creative vision into reality. I'm ready to start whenever you are.</p>
-                    </div>
-                    <div class="cta-actions">
-                        <a href="mailto:anishoficial@gmail.com" class="btn btn-primary">
-                            <span>Start a Project</span>
-                            <i class="fas fa-arrow-right"></i>
-                        </a>
-                        <a href="tel:+917404663279" class="btn btn-outline">
-                            <span>Schedule a Call</span>
-                            <i class="fas fa-phone"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <p>&copy; 2025 Anish Saini. All rights reserved.</p>
-                <p class="footer-tagline">Crafted with <i class="fas fa-heart"></i> and creativity</p>
-            </div>
-        </div>
-    </footer>
-
-    <script src="js/script.js"></script>
+<footer class="contact" id="contact">
+  <canvas class="edge" data-color="#b8000c" aria-hidden="true"></canvas>
+  <div class="cols">
+    <div>
+      <h2>Tell me about your video</h2>
+      <p>I’m available for freelance work and reply within 24 hours.</p>
+      <p class="direct">
+        <a href="mailto:anishoficial@gmail.com">anishoficial@gmail.com</a>
+        <a href="tel:+917404663279">+91 74046 63279</a>
+      </p>
+    </div>
+    <form id="brief">
+      <label for="who">Your name<input id="who" name="who" autocomplete="name" required></label>
+      <div class="two">
+        <label for="service">What you need<select id="service" name="service">
+          <option>Video editing</option><option>Color grading</option><option>Motion graphics</option><option>3D animation</option><option>Full production</option><option>Something else</option>
+        </select></label>
+        <label for="budget">Budget<select id="budget" name="budget">
+          <option>Not sure yet</option><option>₹500 to ₹1,000</option><option>₹1,000 to ₹5,000</option><option>₹5,000 to ₹10,000</option><option>₹10,000 or more</option>
+        </select></label>
+      </div>
+      <label for="message">About the project<textarea id="message" name="message" rows="4" required></textarea></label>
+      <div class="actions">
+        <button class="btn solid" type="submit">Open as an email</button>
+        <button class="btn" type="button" id="copy">Copy the message</button>
+      </div>
+      <p class="status" id="status" role="status">This opens your email app with the message filled in. You press send.</p>
+    </form>
+  </div>
+  <div class="end">
+    <span>© 2026 Anish Saini</span>
+    <div>
+      <a href="https://www.instagram.com/ink.an.pixels/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.linkedin.com/in/anish-saini-544449275/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://medium.com/@ink_pixels" target="_blank" rel="noopener">Medium</a>
+      <a href="https://github.com/anishsaini" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</footer>
+<script src="js/script.js?v=3"></script>
 </body>
-
 </html>
