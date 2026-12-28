@@ -3,194 +3,218 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Anish Saini, video editor and motion designer</title>
-<meta name="description" content="Anish Saini edits, grades and animates video. Freelance video editor, colorist and motion designer based in Kurukshetra, India, working remotely.">
-<meta property="og:title" content="Anish Saini, video editor and motion designer">
-<meta property="og:description" content="Video editing, color grading, motion graphics and 3D. Freelance, working remotely from Kurukshetra, India.">
+<title>Ink &amp; Pixels | Video, ads and social media</title>
+<meta name="description" content="Ink &amp; Pixels makes videos, runs ads and manages social media for growing businesses. Marketing team from ₹15,000 a month. Based in Kurukshetra, working remotely.">
+<meta property="og:title" content="Ink &amp; Pixels">
+<meta property="og:description" content="Videos, ads and social media for growing businesses.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://anishsaini.github.io/">
-<meta name="theme-color" content="#ececee">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:image" content="https://anishsaini.github.io/images/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f6f6f7">
+<script>
+{ let t; try { t = localStorage.getItem('theme'); } catch {}
+  document.documentElement.dataset.theme = t || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); }
+</script>
+<link rel="icon" href="favicon.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,700;0,900;1,900&display=swap">
-<link rel="stylesheet" href="css/style.css?v=3">
-<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&display=swap">
+<link rel="stylesheet" href="css/style.css?v=6">
 </head>
 <body>
 <a class="skip" href="#work">Skip to the work</a>
 
-<header class="hero" id="top">
-  <nav aria-label="Main">
-    <a class="me" href="#top">Anish Saini</a>
-    <div>
+<header class="bar">
+  <div class="in">
+    <a class="logo" href="#top" aria-label="Ink &amp; Pixels, back to top"><img class="lt" src="images/logo.webp" width="1200" height="269" alt=""><img class="dk" src="images/logo-dark.webp" width="1200" height="269" alt=""></a>
+    <nav aria-label="Main">
       <a href="#work">Work</a>
-      <a href="#skills">Skills</a>
+      <a href="#services">Services</a>
       <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </div>
-  </nav>
-  <div class="stage">
-    <h1>Anish <span>Saini</span></h1>
-    <canvas id="name" aria-hidden="true"></canvas>
-  </div>
-  <div class="intro">
-    <p>I edit, grade and animate video. Freelance, based in Kurukshetra and working remotely.</p>
-    <div class="actions">
-      <a class="btn solid" href="#work">See the work</a>
-      <a class="btn" href="#contact">Start a project</a>
-    </div>
+      <a class="cta" href="#contact">Contact</a>
+      <button class="mode" id="mode" type="button" aria-label="Dark mode" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="moon" d="M20 14.500A8.500 8.500 0 1 1 9.500 4a7 7 0 0 0 10.500 10.500z"/><g class="sun"><circle cx="12" cy="12" r="4.200"/><path d="M12 2.500v2.500M12 19v2.500M2.500 12H5M19 12h2.500M5.300 5.300 7 7M17 17l1.700 1.700M18.700 5.300 17 7M7 17l-1.700 1.700"/></g></svg></button>
+    </nav>
   </div>
 </header>
 
-<main>
-<section class="work" id="work">
-  <canvas class="edge" data-color="#0f0d0e" aria-hidden="true"></canvas>
-  <h2>Selected work</h2>
-
-  <article class="lead">
-    <a class="pic" href="https://www.linkedin.com/posts/anish-saini-544449275_unrealengine5-davinciresolve-videoediting-activity-7374747117350957056-emrg" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-      <img src="images/spaceship.webp" width="1920" height="802" alt="">
-    </a>
-    <div class="text">
-      <h3>Spaceship, a cinematic trailer in Unreal Engine</h3>
-      <div>
-        <p>A spacecraft crosses the scale of a planet. Sequencer drives the camera and flight path, physics gives the ship its weight, and engine glow and atmospheric entry effects carry the speed.</p>
-        <a class="go" href="https://www.linkedin.com/posts/anish-saini-544449275_unrealengine5-davinciresolve-videoediting-activity-7374747117350957056-emrg" target="_blank" rel="noopener">Watch the trailer on LinkedIn</a>
-      </div>
-      <dl>
-        <dt>Role</dt><dd>Modeling, texturing, edit, grade and sound design</dd>
-        <dt>Tools</dt><dd>Unreal Engine 5, Blender</dd>
-      </dl>
+<main id="top">
+<section class="hero">
+  <canvas id="ink" aria-hidden="true"></canvas>
+  <div class="in top">
+    <h1>
+      <img class="word ink lt" src="images/logo.webp" width="1200" height="269" alt="Ink &amp;">
+      <img class="word ink dk" src="images/logo-dark.webp" width="1200" height="269" alt="Ink &amp;">
+      <img class="word pix lt" src="images/logo.webp" width="1200" height="269" alt="Pixels">
+      <img class="word pix dk" src="images/logo-dark.webp" width="1200" height="269" alt="Pixels">
+      <button class="hit" id="play" type="button" aria-label="Pixels: play the maze game"></button>
+    </h1>
+    <p class="big">Videos, ads and social media that bring people to your business.</p>
+    <div class="actions">
+      <a class="btn solid" href="#work">Watch the work</a>
+      <a class="btn" href="#contact">Start a project</a>
     </div>
-  </article>
-
-  <div class="pair images">
-    <article>
-      <a class="pic" href="https://www.linkedin.com/feed/update/urn:li:activity:7384834982466232320/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-        <img src="images/nike.webp" width="1918" height="1012" loading="lazy" alt="">
-      </a>
-      <h3>Nike-inspired animation</h3>
-      <p>A five-second product spot built on motion, typography and rhythm.</p>
-      <dl>
-        <dt>Role</dt><dd>Motion designer</dd>
-        <dt>Tools</dt><dd>After Effects</dd>
-      </dl>
-      <a class="go" href="https://www.linkedin.com/feed/update/urn:li:activity:7384834982466232320/" target="_blank" rel="noopener">Watch the animation on LinkedIn</a>
-    </article>
-    <article>
-      <a class="pic" href="https://www.patreon.com/posts/realistic-slim-141899961" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-        <img src="images/keyboard.webp" width="1219" height="748" loading="lazy" alt="">
-      </a>
-      <h3>Slim keyboard, a game-ready 3D model</h3>
-      <p>A detailed asset for games, cinematics and product renders. Works in Unreal Engine 5, Blender and Maya.</p>
-      <dl>
-        <dt>Role</dt><dd>Modeling and texturing</dd>
-        <dt>Tools</dt><dd>Blender</dd>
-      </dl>
-      <a class="go" href="https://www.patreon.com/posts/realistic-slim-141899961" target="_blank" rel="noopener">Get the model on Patreon</a>
-    </article>
+    <p class="social">
+      <a href="https://www.instagram.com/ink.an.pixels/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.500"/><circle cx="12" cy="12" r="4.200"/><circle class="dot" cx="17.200" cy="6.800" r="1.200"/></svg>@ink.an.pixels</a>
+      <a href="https://www.linkedin.com/in/anish-saini-544449275/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M7.700 10.500V17M11.500 17v-6.500M11.500 13.500c0-3.800 5-4 5-.3V17"/><circle class="dot" cx="7.700" cy="7.500" r="1.200"/></svg>LinkedIn</a>
+    </p>
   </div>
-
-  <div class="pair color">
-    <article>
-      <!-- To use a real frame from the film, replace images/kashmir-scene.svg in both places below, then update the caption. -->
-      <div class="wipe" id="wipe">
-        <img src="images/kashmir-scene.svg" width="1200" height="675" loading="lazy" alt="Illustration of a covered boat on a mountain lake at sunset">
-        <img class="flat" src="images/kashmir-scene.svg" width="1200" height="675" loading="lazy" alt="">
-        <i aria-hidden="true"></i>
-        <input id="grade" type="range" min="0" max="100" value="42" aria-label="Compare flat and graded color">
-      </div>
-      <p class="note">Drag to grade. An illustration made for this page, not a frame from the film.</p>
-      <h3>Kashmir, a frame of pure calmness</h3>
-      <p>Snow-draped mountains and clear lakes in 30 seconds, paced and graded for calm.</p>
-      <dl>
-        <dt>Role</dt><dd>Video editor and colorist</dd>
-        <dt>Tools</dt><dd>DaVinci Resolve</dd>
-      </dl>
-      <a class="go" href="https://www.linkedin.com/feed/update/urn:li:activity:7382419469068861440/" target="_blank" rel="noopener">Watch the film on LinkedIn</a>
-    </article>
-    <article class="panel">
-      <canvas id="chips" aria-hidden="true"></canvas>
-      <h3>Cinematic color transformation</h3>
-      <p>A 3:15 showcase of what correction and custom LUTs can do to ordinary footage.</p>
-      <dl>
-        <dt>Role</dt><dd>Colorist</dd>
-        <dt>Tools</dt><dd>DaVinci Resolve, custom LUTs, HDR grading</dd>
-      </dl>
-      <a class="go" href="https://www.instagram.com/ink.an.pixels/" target="_blank" rel="noopener">See it on Instagram</a>
-    </article>
+  <div class="fan">
+    <a class="leaf l2" href="video/social-reel.mp4" data-open="3" aria-label="Watch The tool in your pocket"><img src="images/social-reel.webp" width="600" height="1066" alt=""></a>
+    <a class="leaf l1" href="video/real-estate.mp4" data-open="2" aria-label="Watch Behind every real estate post"><img src="images/real-estate.webp" width="600" height="1066" alt=""></a>
+    <a class="leaf r1" href="video/brand-film.mp4" data-open="1" aria-label="Watch Marketing that brings people in"><img src="images/brand-film.webp" width="600" height="1066" alt=""></a>
+    <a class="leaf r2" href="video/nike.mp4" data-open="4" aria-label="Watch Nike-inspired animation"><img src="images/nike.webp" width="1918" height="1012" alt=""></a>
+    <a class="leaf screen" id="screen" href="video/marketing-team-ad.mp4" data-open="0" aria-label="Watch the marketing team ad with sound">
+      <video id="loop" src="video/marketing-team-loop.mp4" poster="images/ad.webp" width="480" height="854" muted loop playsinline preload="metadata"></video>
+      <span class="chip">Watch with sound</span>
+    </a>
   </div>
 </section>
 
-<section class="skills" id="skills">
-  <h2>What I can take on</h2>
-  <ul>
-    <li><h3>Video editing</h3><p>Cutting, trimming and pacing footage so the story holds from first frame to last.</p><span>DaVinci Resolve, CapCut</span></li>
-    <li><h3>Color grading</h3><p>Correction and grading that set the mood of every shot.</p><span>DaVinci Resolve</span></li>
-    <li><h3>Motion graphics</h3><p>Animation, typography and rhythm for brands and social video.</p><span>After Effects</span></li>
-    <li><h3>3D animation</h3><p>Models and movement, from a single product to a full shot.</p><span>Blender, Unreal Engine</span></li>
-    <li><h3>Real-time environments</h3><p>Worlds built, lit and rendered in engine.</p><span>Unreal Engine</span></li>
-    <li><h3>Visual design</h3><p>Composition, type and stills that match the film.</p><span>Photoshop</span></li>
-  </ul>
+<section class="work" id="work">
+  <div class="in">
+    <div class="head">
+      <h2>Work</h2>
+      <div class="tabs" role="group" aria-label="Filter the work">
+        <button type="button" data-show="all" aria-pressed="true">All</button>
+        <button type="button" data-show="reels" aria-pressed="false">Reels and ads</button>
+        <button type="button" data-show="films" aria-pressed="false">Motion and 3D</button>
+      </div>
+    </div>
+
+    <ul class="reels">
+      <li><a class="card" href="video/marketing-team-ad.mp4">
+        <span class="pic"><img src="images/ad.webp" width="600" height="1066" loading="lazy" alt="Presenter in a red varsity jacket under the words Team Marketing"><i class="play"></i><span class="cap"><strong>Your entire marketing team</strong><small>Ink &amp; Pixels ad, 0:29</small></span></span>
+      </a></li>
+      <li><a class="card" href="video/brand-film.mp4">
+        <span class="pic"><img src="images/brand-film.webp" width="600" height="1066" loading="lazy" alt="Presenter in a red cap below the Ink &amp; Pixels name"><i class="play"></i><span class="cap"><strong>Marketing that brings people in</strong><small>Brand film, 0:47</small></span></span>
+      </a></li>
+      <li><a class="card" href="video/real-estate.mp4">
+        <span class="pic"><img src="images/real-estate.webp" width="600" height="1066" loading="lazy" alt="Realtor speaking, with the word goal set behind them"><i class="play"></i><span class="cap"><strong>Behind every real estate post</strong><small>Talking-head reel, 0:48</small></span></span>
+      </a></li>
+      <li><a class="card" href="video/social-reel.mp4">
+        <span class="pic"><img src="images/social-reel.webp" width="600" height="1066" loading="lazy" alt="Speaker at a microphone with a green caption reading unique"><i class="play"></i><span class="cap"><strong>The tool in your pocket</strong><small>Captioned reel, 0:27</small></span></span>
+      </a></li>
+    </ul>
+
+    <ul class="films">
+      <li><a class="card" href="video/nike.mp4" data-wide>
+        <span class="pic"><img src="images/nike.webp" width="1918" height="1012" loading="lazy" alt="Black sneaker beside the words Be Original"><i class="play"></i><span class="cap"><strong>Nike-inspired animation</strong><small>Motion graphics, 0:05</small></span></span>
+      </a></li>
+      <li><a class="card" href="video/spaceship.mp4" data-wide>
+        <span class="pic"><img src="images/spaceship.webp" width="1920" height="802" loading="lazy" alt="Rows of white-armored troopers in black and white"><i class="play"></i><span class="cap"><strong>Spaceship trailer</strong><small>Unreal Engine film, 0:29</small></span></span>
+      </a></li>
+    </ul>
+
+    <ul class="more" aria-label="More projects">
+      <li><a href="https://www.linkedin.com/feed/update/urn:li:activity:7382419469068861440/" target="_blank" rel="noopener"><strong>Kashmir, a frame of pure calmness</strong><span>Edit and color grade</span><em>LinkedIn</em></a></li>
+      <li><a href="https://www.patreon.com/posts/realistic-slim-141899961" target="_blank" rel="noopener"><strong>Slim keyboard, a game-ready model</strong><span>3D model for Unreal, Blender and Maya</span><em>Patreon</em></a></li>
+      <li><a href="https://www.instagram.com/ink.an.pixels/" target="_blank" rel="noopener"><strong>Everything else we post</strong><span>Reels, grades and behind the scenes</span><em>Instagram</em></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="in">
+    <h2>Services</h2>
+    <p class="lede">Hand over all your marketing, or just one video.</p>
+    <div class="offers">
+      <div class="plan">
+        <h3>A full marketing team, every month</h3>
+        <p class="price">₹15,000 <span>a month and up</span></p>
+        <ul>
+          <li>Social media management</li>
+          <li>Two content creation sessions</li>
+          <li>Meta and Google ads</li>
+          <li>Search engine optimization</li>
+          <li>Content strategy and graphic design</li>
+          <li>Monthly calendar and reporting</li>
+        </ul>
+        <a class="btn light" href="#contact" data-need="Monthly marketing team">Ask about the plan</a>
+      </div>
+      <article class="tile"><div class="art cut" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><b></b></div><h3>Video editing</h3><p>Reels, ads, short films and promos, cut to hold attention.</p></article>
+      <article class="tile"><div class="art grade" aria-hidden="true"><i></i><i></i><i></i></div><h3>Color grading</h3><p>Correction and a consistent look, finished in DaVinci Resolve.</p></article>
+      <article class="tile"><div class="art motion" aria-hidden="true"><i></i><i></i><i></i></div><h3>Motion graphics</h3><p>Animated type, titles and product spots in After Effects.</p></article>
+      <article class="tile"><div class="art cube" aria-hidden="true"><span><i></i><i></i><i></i><i></i><i></i><i></i></span></div><h3>3D animation</h3><p>Models, scenes and films in Blender and Unreal Engine.</p></article>
+    </div>
+  </div>
 </section>
 
 <section class="about" id="about">
-  <h2>About</h2>
-  <p class="big">I’m a video editor and animator who cares about the details: where a cut lands, how a color feels, when a title moves.</p>
-  <div class="facts">
-    <div>
-      <h3>Freelance editor and animator</h3>
-      <p>Self-employed, remote. Current.</p>
-      <p>Short films, promotional videos and social content, with custom animation, visual effects and color grading.</p>
-    </div>
-    <div>
-      <h3>Bachelor’s in Computer Applications</h3>
-      <p>Kurukshetra University, October 2022 to June 2025.</p>
+  <div class="in">
+    <h2>About</h2>
+    <div class="who">
+      <p class="big">Ink &amp; Pixels is Anish Saini, a video editor and animator from Kurukshetra, India.</p>
+      <div>
+        <p>Anish edits, grades and animates for brands and creators, and works remotely with clients anywhere. He holds a Bachelor’s in Computer Applications from Kurukshetra University.</p>
+        <p class="links">
+          <a href="https://www.instagram.com/ink.an.pixels/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.linkedin.com/in/anish-saini-544449275/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://medium.com/@ink_pixels" target="_blank" rel="noopener">Medium</a>
+          <a href="https://github.com/anishsaini" target="_blank" rel="noopener">GitHub</a>
+        </p>
+      </div>
     </div>
   </div>
 </section>
 </main>
 
 <footer class="contact" id="contact">
-  <canvas class="edge" data-color="#b8000c" aria-hidden="true"></canvas>
-  <div class="cols">
-    <div>
-      <h2>Tell me about your video</h2>
-      <p>I’m available for freelance work and reply within 24 hours.</p>
-      <p class="direct">
-        <a href="mailto:anishoficial@gmail.com">anishoficial@gmail.com</a>
-        <a href="tel:+917404663279">+91 74046 63279</a>
-      </p>
-    </div>
-    <form id="brief">
-      <label for="who">Your name<input id="who" name="who" autocomplete="name" required></label>
-      <div class="two">
-        <label for="service">What you need<select id="service" name="service">
-          <option>Video editing</option><option>Color grading</option><option>Motion graphics</option><option>3D animation</option><option>Full production</option><option>Something else</option>
-        </select></label>
-        <label for="budget">Budget<select id="budget" name="budget">
-          <option>Not sure yet</option><option>₹500 to ₹1,000</option><option>₹1,000 to ₹5,000</option><option>₹5,000 to ₹10,000</option><option>₹10,000 or more</option>
-        </select></label>
+  <div class="in">
+    <div class="cols">
+      <div>
+        <h2>Tell us what you need</h2>
+        <p>Send a few lines about your business or your video. We reply within 24 hours.</p>
+        <p class="direct">
+          <a href="mailto:anishoficial@gmail.com">anishoficial@gmail.com</a>
+          <a href="tel:+917404663279">+91 74046 63279</a>
+        </p>
+        <p class="social">
+          <a href="https://www.instagram.com/ink.an.pixels/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.500"/><circle cx="12" cy="12" r="4.200"/><circle class="dot" cx="17.200" cy="6.800" r="1.200"/></svg>@ink.an.pixels</a>
+          <a href="https://www.linkedin.com/in/anish-saini-544449275/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M7.700 10.500V17M11.500 17v-6.500M11.500 13.500c0-3.800 5-4 5-.3V17"/><circle class="dot" cx="7.700" cy="7.500" r="1.200"/></svg>LinkedIn</a>
+        </p>
       </div>
-      <label for="message">About the project<textarea id="message" name="message" rows="4" required></textarea></label>
-      <div class="actions">
-        <button class="btn solid" type="submit">Open as an email</button>
-        <button class="btn" type="button" id="copy">Copy the message</button>
-      </div>
-      <p class="status" id="status" role="status">This opens your email app with the message filled in. You press send.</p>
-    </form>
-  </div>
-  <div class="end">
-    <span>© 2026 Anish Saini</span>
-    <div>
-      <a href="https://www.instagram.com/ink.an.pixels/" target="_blank" rel="noopener">Instagram</a>
-      <a href="https://www.linkedin.com/in/anish-saini-544449275/" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://medium.com/@ink_pixels" target="_blank" rel="noopener">Medium</a>
-      <a href="https://github.com/anishsaini" target="_blank" rel="noopener">GitHub</a>
+      <form id="brief" action="https://formsubmit.co/anishoficial@gmail.com" method="POST">
+        <div class="two">
+          <label for="who">Your name<input id="who" name="name" autocomplete="name" required></label>
+          <label for="email">Your email<input id="email" name="email" type="email" autocomplete="email" required></label>
+        </div>
+        <div class="two">
+          <label for="need">What you need<select id="need" name="need">
+            <option>Monthly marketing team</option><option>Video editing</option><option>Color grading</option><option>Motion graphics</option><option>3D animation</option><option>Something else</option>
+          </select></label>
+          <label for="budget">Budget<select id="budget" name="budget">
+            <option>Not sure yet</option><option>Under ₹5,000</option><option>₹5,000 to ₹15,000</option><option>₹15,000 or more</option>
+          </select></label>
+        </div>
+        <label for="message">Your message<textarea id="message" name="message" rows="5" required></textarea></label>
+        <input class="trap" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn solid" type="submit" id="send">Send message</button>
+        <p class="status" id="status" role="status"></p>
+      </form>
     </div>
+    <p class="end">© 2026 Ink &amp; Pixels</p>
   </div>
 </footer>
-<script src="js/script.js?v=3"></script>
+
+<dialog id="player" aria-label="Video">
+  <video id="big" controls playsinline loop></video>
+  <button type="button" class="round" id="shut" aria-label="Close"></button>
+  <button type="button" class="round" id="prev" aria-label="Previous video"></button>
+  <button type="button" class="round" id="next" aria-label="Next video"></button>
+</dialog>
+<dialog id="game" aria-label="Eat the pixels, a maze game">
+  <div class="ghead">
+    <p>Score <b class="gscore">0</b></p><p>Best <b class="gbest">0</b></p><p>Lives <b class="glives">3</b></p><p>Level <b class="glevel">1</b></p>
+  </div>
+  <div class="gfield"><canvas tabindex="-1" aria-label="Maze"></canvas>
+    <div class="gmsg"><h3></h3><p></p><button class="btn light" type="button">Play</button></div>
+  </div>
+  <div class="gpad" aria-label="Direction buttons">
+    <button type="button" data-dir="up" aria-label="Up"></button><button type="button" data-dir="left" aria-label="Left"></button><button type="button" data-dir="down" aria-label="Down"></button><button type="button" data-dir="right" aria-label="Right"></button>
+  </div>
+  <div class="gfoot"><span class="keys">Arrow keys or WASD to move, P to pause</span><button type="button" class="gsound">Sound on</button><button type="button" class="gclose">Close</button></div>
+</dialog>
+<script src="js/script.js?v=6"></script>
 </body>
 </html>
