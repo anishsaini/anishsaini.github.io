@@ -171,9 +171,12 @@ dialog::backdrop { background: #121013b3; backdrop-filter: blur(14px); -webkit-b
 #player { width: 100vw; height: 100dvh; max-height: none; border-radius: 0; background: none; overflow: hidden; }
 #player[open] { display: grid; place-items: center; }
 #player::backdrop { background: #0b090ce6; }
-#big { width: auto; height: auto; max-width: min(1080px, 100vw - 32px); max-height: calc(100dvh - 48px); border-radius: 22px; background: #000; view-transition-name: clip; }
-#big.tall { height: calc(100dvh - 48px); aspect-ratio: 9 / 16; }
-#big.wide { width: min(1080px, 100vw - 32px); aspect-ratio: 16 / 9; }
+/* The small preview shows at once; the full video fades in over it when ready. */
+#stage { --gap: 48px; position: relative; overflow: hidden; width: min(1080px, 100vw - 32px); aspect-ratio: 16 / 9; border-radius: 22px; background: #000; view-transition-name: clip; }
+#stage.tall { width: min(100vw - 32px, (100dvh - var(--gap)) * 9 / 16); aspect-ratio: 9 / 16; }
+#stage video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+#big { visibility: hidden; opacity: 0; transition: opacity .25s; }
+.ready #big { visibility: visible; opacity: 1; }
 .round { position: absolute; z-index: 1; width: 52px; height: 52px; border: 0; border-radius: 50%; background: #ffffff26; backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); cursor: pointer; transition: background .2s; }
 .round:hover { background: var(--red); }
 .round::before { content: ''; position: absolute; inset: 0; margin: auto; width: 11px; height: 11px; border: solid #fff; border-width: 0 0 2.5px 2.5px; rotate: 45deg; translate: 2px; }
@@ -218,7 +221,7 @@ dialog::backdrop { background: #121013b3; backdrop-filter: blur(14px); -webkit-b
   .cols { padding: 20px; } .cols > div { padding: 14px 8px 0; }
   .reels { grid-template-columns: 1fr 1fr; } .more { grid-template-columns: minmax(0, 1fr); }
   #prev, #next { top: auto; bottom: 22px; } #prev { left: calc(50% - 60px); } #next { right: calc(50% - 60px); }
-  #big, #big.tall { max-height: calc(100dvh - 190px); }
+  #stage { --gap: 190px; }
 }
 @media (max-width: 560px) {
   :root { --r: 22px; }

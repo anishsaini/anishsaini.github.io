@@ -125,17 +125,48 @@
 
   /* Videos: hover to play, click to make bigger. */
   const cards = [...document.querySelectorAll('.card')], leaves = [...document.querySelectorAll('.leaf')];
-  const player = $('player'), big = $('big');
+  const player = $('player'), stage = $('stage'), small = $('small'), big = $('big');
   let now = 0, source = null;
+
+  // Each video has a small copy. These load one at a time once the page is ready,
+  // so hovering starts at once. Skipped when the visitor is saving data.
+  const ready = new Map();
+  const copyOf = a => a.getAttribute('href').replace('team-ad', 'team').replace('.mp4', '-preview.mp4');
+  const preview = a => ready.get(copyOf(a)) || copyOf(a);
+  let fetching = null, resume = 0;
+  const queue = navigator.connection?.saveData ? [] : [...new Set([...[...leaves].reverse(), ...cards].map(copyOf))].filter(u => u !== loop.getAttribute('src'));
+  async function warm() {
+    if (fetching || !queue.length || player.open) return;
+    const url = queue[0], ctl = fetching = new AbortController();
+    try {
+      const res = await fetch(url, { signal: ctl.signal, priority: 'low' });
+      if (res.ok) ready.set(url, URL.createObjectURL(await res.blob()));
+      queue.shift();
+    } catch { if (!ctl.signal.aborted) queue.shift(); }
+    fetching = null;
+    if (!ctl.signal.aborted) warm();
+  }
+  // Whatever the visitor is watching gets the connection first.
+  function yieldTo(v) {
+    fetching?.abort();
+    clearTimeout(resume);
+    const go = () => { clearTimeout(resume); warm(); };
+    v.addEventListener('canplaythrough', go, { once: true });
+    resume = setTimeout(go, 6000);
+  }
+  if (document.readyState === 'complete') warm(); else addEventListener('load', warm, { once: true });
 
   function peek(a) {
     let v = a.querySelector('video');
     if (!v) {
       v = Object.assign(document.createElement('video'), { muted: true, loop: true, playsInline: true, preload: 'auto', className: 'peek' });
-      v.src = a.getAttribute('href').replace('team-ad', 'team').replace('.mp4', '-loop.mp4'); // small silent copy, so it starts quickly
+      v.src = preview(a);
+      if (!v.src.startsWith('blob:')) yieldTo(v);
       v.addEventListener('playing', () => v.classList.add('on'));
       (a.querySelector('.pic') || a).append(v);
     }
+    // Still waiting for the network, but the background copy has arrived: use that.
+    else if (v !== loop && v.readyState < 3 && ready.has(copyOf(a)) && !v.src.startsWith('blob:')) v.src = preview(a);
     a.dataset.playing = '';
     v.play().catch(() => {});
   }
@@ -157,40 +188,101 @@
   }
 
   // Grows the video out of the card that was clicked, where the browser supports it.
-  function morph(el, change) {
-    if (!document.startViewTransition || still || !el || !el.offsetWidth) return change();
-    big.style.viewTransitionName = player.open ? '' : 'none';
-    if (!player.open) el.style.viewTransitionName = 'clip';
-    const t = document.startViewTransition(() => {
-      const opening = !player.open;
-      change();
-      big.style.viewTransitionName = opening ? '' : 'none';
+  let moving = null;
+  async function morph(el, change) {
+    if (moving) { // a quick second click: finish the running movement first
+      moving.skipTransition();
+      await moving.updateCallbackDone.catch(() => {});
+    }
+    if (!document.startViewTransition || document.hidden || still || !el || !el.offsetWidth) return change();
+    const opening = !player.open;
+    stage.style.viewTransitionName = opening ? 'none' : '';
+    if (opening) el.style.viewTransitionName = 'clip';
+    const t = moving = document.startViewTransition(async () => {
+      await change();
+      stage.style.viewTransitionName = opening ? '' : 'none';
       el.style.viewTransitionName = opening ? '' : 'clip';
     });
-    t.finished.finally(() => { el.style.viewTransitionName = ''; big.style.viewTransitionName = ''; });
+    t.ready.catch(() => {});
+    t.finished.catch(() => {}).finally(() => {
+      el.style.viewTransitionName = '';
+      if (moving === t) { moving = null; stage.style.viewTransitionName = ''; }
+    });
   }
+
+  // Shows the small copy straight away, with sound. The full video loads behind it and
+  // takes over once it has caught up; on a very slow connection the small copy just plays on.
+  let turn = 0;
   function load(i, from = 0) {
     now = (i + cards.length) % cards.length;
-    const c = cards[now];
-    big.className = 'wide' in c.dataset ? 'wide' : 'tall';
-    big.poster = c.querySelector('img').src;
+    const c = cards[now], mine = ++turn, name = c.querySelector('strong').textContent;
+    stage.className = 'wide' in c.dataset ? 'wide' : 'tall';
+    small.poster = c.querySelector('img').src;
+    small.src = preview(c);
     big.src = c.getAttribute('href');
-    big.setAttribute('aria-label', c.querySelector('strong').textContent);
-    big.muted = false;
-    if (from) big.currentTime = from;
-    big.play().catch(() => { big.muted = true; big.play().catch(() => {}); });
+    for (const v of [small, big]) { v.setAttribute('aria-label', name); if (from) v.currentTime = from; }
+    small.muted = false;
+    big.muted = true;
+    small.play().catch(() => { if (mine === turn) { small.muted = true; small.play().catch(() => {}); } });
+
+    let started = false, moved = 0;
+    const check = setInterval(() => {
+      if (mine !== turn || big.error) return clearInterval(check);
+      if (big.readyState < 2 || big.seeking) return;
+      const at = small.currentTime, b = big.buffered;
+      if (!started) {
+        if (small.paused || small.readyState < 2 || document.fullscreenElement === small || small.webkitDisplayingFullscreen) return;
+        let end = -1;
+        for (let k = 0; k < b.length; k++) if (b.start(k) <= at + .1 && b.end(k) > at) end = b.end(k);
+        if (end >= Math.min(at + 3, big.duration - .2)) {
+          started = true;
+          big.currentTime = Math.min(at + .12, big.duration - .05);
+          big.play().catch(() => {});
+        } else if (big.paused) {
+          big.play().catch(() => {}); // plays along unseen, so the browser keeps loading ahead
+        } else if ((at < big.currentTime - 1 || at > big.currentTime + 20) && performance.now() - moved > 3000) {
+          moved = performance.now(); // the visitor skipped, or the video looped
+          big.currentTime = at;
+        }
+      } else if (!big.paused && big.readyState > 2) {
+        clearInterval(check);
+        big.volume = small.volume;
+        big.muted = small.muted;
+        small.muted = true;
+        stage.classList.add('ready');
+        setTimeout(() => { if (mine === turn) small.pause(); }, 300);
+      }
+    }, 60);
+
+    // Resolves when the preview has a picture, so the enlarging movement starts on it.
+    return new Promise(done => {
+      const t0 = performance.now();
+      const look = () => small.readyState > 1 && !small.seeking || performance.now() - t0 > 200 ? done() : setTimeout(look, 16);
+      look();
+    });
   }
   function enlarge(a) {
-    const small = a.querySelector('video'), from = small && small.currentTime || 0;
+    const v = a.querySelector('video'), from = v && v.currentTime || 0;
     source = a.querySelector('.pic') || a;
+    // Started inside the click so phones allow sound later.
+    for (const v of [small, big]) { v.muted = false; v.play().catch(() => {}); v.pause(); }
+    fetching?.abort();
     morph(source, () => {
-      load(cards.findIndex(c => c.getAttribute('href') === a.getAttribute('href')), from);
+      const shown = load(cards.findIndex(c => c.getAttribute('href') === a.getAttribute('href')), from);
       player.showModal();
       loop.pause();
       [...cards, ...leaves].forEach(rest);
+      return shown;
     });
   }
-  const shrink = () => { if (player.open) morph(source, () => player.close()); };
+  function tidy() {
+    turn++;
+    for (const v of [small, big]) { v.pause(); v.removeAttribute('src'); v.load(); }
+    stage.classList.remove('ready');
+    warm();
+    if (!still) loop.play().catch(() => {});
+  }
+  const shrink = () => { if (player.open) morph(source, () => { if (player.open) { player.close(); tidy(); } }); };
   for (const a of [...cards, ...leaves]) a.addEventListener('click', e => {
     if (e.metaKey || e.ctrlKey || e.shiftKey) return;
     e.preventDefault();
@@ -205,7 +297,7 @@
     if (e.key === 'ArrowLeft') { e.preventDefault(); load(now - 1); }
     if (e.key === 'ArrowRight') { e.preventDefault(); load(now + 1); }
   });
-  player.addEventListener('close', () => { big.pause(); big.removeAttribute('src'); big.load(); if (!still) loop.play().catch(() => {}); });
+  player.addEventListener('close', () => { if (!player.open && small.hasAttribute('src')) tidy(); });
 
   /* Work filter */
   const tabs = [...document.querySelectorAll('.tabs button')];

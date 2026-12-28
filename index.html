@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&display=swap">
-<link rel="stylesheet" href="css/style.css?v=6">
+<link rel="stylesheet" href="css/style.css?v=7">
 </head>
 <body>
 <a class="skip" href="#work">Skip to the work</a>
@@ -65,7 +65,7 @@
     <a class="leaf r1" href="video/brand-film.mp4" data-open="1" aria-label="Watch Marketing that brings people in"><img src="images/brand-film.webp" width="600" height="1066" alt=""></a>
     <a class="leaf r2" href="video/nike.mp4" data-open="4" aria-label="Watch Nike-inspired animation"><img src="images/nike.webp" width="1918" height="1012" alt=""></a>
     <a class="leaf screen" id="screen" href="video/marketing-team-ad.mp4" data-open="0" aria-label="Watch the marketing team ad with sound">
-      <video id="loop" src="video/marketing-team-loop.mp4" poster="images/ad.webp" width="480" height="854" muted loop playsinline preload="metadata"></video>
+      <video id="loop" src="video/marketing-team-preview.mp4" poster="images/ad.webp" width="480" height="854" muted loop playsinline preload="metadata"></video>
       <span class="chip">Watch with sound</span>
     </a>
   </div>
@@ -198,7 +198,10 @@
 </footer>
 
 <dialog id="player" aria-label="Video">
-  <video id="big" controls playsinline loop></video>
+  <div id="stage">
+    <video id="small" controls playsinline loop></video>
+    <video id="big" controls playsinline loop></video>
+  </div>
   <button type="button" class="round" id="shut" aria-label="Close"></button>
   <button type="button" class="round" id="prev" aria-label="Previous video"></button>
   <button type="button" class="round" id="next" aria-label="Next video"></button>
@@ -215,6 +218,6 @@
   </div>
   <div class="gfoot"><span class="keys">Arrow keys or WASD to move, P to pause</span><button type="button" class="gsound">Sound on</button><button type="button" class="gclose">Close</button></div>
 </dialog>
-<script src="js/script.js?v=6"></script>
+<script src="js/script.js?v=7"></script>
 </body>
 </html>
